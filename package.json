@@ -1,0 +1,11 @@
+{
+  "name": "gguf-resume",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test test/download.test.ts",
+    "demo": "node demo.ts"
+  }
+}
